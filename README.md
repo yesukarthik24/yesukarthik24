@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Yesu Karthik Vasadi 👋
 
-<!--
-**yesukarthik24/yesukarthik24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Software Developer passionate about Full Stack Development and IoT-based applications.
 
-Here are some ideas to get you started:
+## Skills
+- Node.js
+- Express.js
+- MongoDB
+- JavaScript
+- Firebase
+- Arduino
+- REST APIs
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- Full Stack CRUD Application
+- Smart Agriculture System
+- Home Automation System
+- Weather Monitoring System
+
+## Interests
+- Backend Development
+- IoT
+- Embedded Systems
+- Software Engineering
+
+## Connect With Me
+- LinkedIn
+- Portfolio
